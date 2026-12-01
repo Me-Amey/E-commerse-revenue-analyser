@@ -1,0 +1,23 @@
+item_id,order_id,product_id,product_name,category,quantity,unit_price,unit_cost,discount_pct
+I001,O001,P1,Wireless Headphones,Electronics,1,2500,1400,20
+I002,O001,P2,Phone Case,Accessories,2,300,80,20
+I003,O002,P3,Running Shoes,Footwear,1,3200,1800,0
+I004,O003,P1,Wireless Headphones,Electronics,1,2500,1400,20
+I005,O004,P4,Yoga Mat,Sports,1,800,350,0
+I006,O004,P5,Water Bottle,Sports,2,450,120,0
+I007,O005,P3,Running Shoes,Footwear,1,3200,1800,10
+I008,O006,P6,Novel - Atomic Habits,Books,3,499,150,0
+I009,O007,P2,Phone Case,Accessories,1,300,80,0
+I010,O007,P7,USB-C Cable,Accessories,2,199,50,0
+I011,O008,P1,Wireless Headphones,Electronics,2,2500,1400,20
+I012,O009,P4,Yoga Mat,Sports,1,800,350,10
+I013,O010,P5,Water Bottle,Sports,1,450,120,0
+I014,O010,P8,Protein Powder,Health,1,1200,600,0
+I015,O011,P1,Wireless Headphones,Electronics,1,2500,1400,15
+I016,O012,P6,Novel - Atomic Habits,Books,2,499,150,0
+I017,O012,P9,Notebook Set,Stationery,,250,70,0
+I018,O013,P3,Running Shoes,Footwear,1,3200,1800,15
+I019,O014,P7,USB-C Cable,Accessories,3,199,50,0
+I020,O014,P2,Phone Case,Accessories,2,300,80,0
+I021,O015,P8,Protein Powder,Health,2,1200,600,10
+I022,O015,P5,Water Bottle,Sports,1,450,120,10

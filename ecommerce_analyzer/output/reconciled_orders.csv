@@ -1,0 +1,23 @@
+item_id,order_id,product_id,product_name,category,quantity,unit_price,unit_cost,discount_pct,line_revenue,line_cost,line_profit,refund_share,net_revenue,net_profit,status,customer_id,customer_name,segment,campaign,order_date
+I001,O001,P1,Wireless Headphones,Electronics,1,2500.0,1400.0,20.0,2000.0,1400.0,600.0,0.0,2000.0,600.0,completed,C1,Alice Sharma,Premium,WINTER20,2024-01-05
+I002,O001,P2,Phone Case,Accessories,2,300.0,80.0,20.0,480.0,160.0,320.0,0.0,480.0,320.0,completed,C1,Alice Sharma,Premium,WINTER20,2024-01-05
+I003,O002,P3,Running Shoes,Footwear,1,3200.0,1800.0,0.0,3200.0,1800.0,1400.0,3200.0,0.0,-1800.0,completed,C2,Bob Patel,Regular,NONE,2024-01-07
+I004,O003,P1,Wireless Headphones,Electronics,1,2500.0,1400.0,20.0,0.0,1400.0,0.0,0.0,0.0,0.0,cancelled,C3,Carol Nair,Premium,WINTER20,2024-01-10
+I005,O004,P4,Yoga Mat,Sports,1,800.0,350.0,0.0,800.0,350.0,450.0,0.0,800.0,450.0,completed,C1,Alice Sharma,Premium,NONE,2024-01-12
+I006,O004,P5,Water Bottle,Sports,2,450.0,120.0,0.0,900.0,240.0,660.0,0.0,900.0,660.0,completed,C1,Alice Sharma,Premium,NONE,2024-01-12
+I007,O005,P3,Running Shoes,Footwear,1,3200.0,1800.0,10.0,2880.0,1800.0,1080.0,0.0,2880.0,1080.0,completed,C4,David Khan,New,NEWUSER10,2024-01-15
+I008,O006,P6,Novel - Atomic Habits,Books,3,499.0,150.0,0.0,1497.0,450.0,1047.0,499.0,998.0,548.0,completed,C5,Eva Singh,Regular,NONE,2024-01-18
+I009,O007,P2,Phone Case,Accessories,1,300.0,80.0,0.0,300.0,80.0,220.0,150.0,150.0,70.0,completed,C2,Bob Patel,Regular,NONE,2024-01-20
+I010,O007,P7,USB-C Cable,Accessories,2,199.0,50.0,0.0,398.0,100.0,298.0,150.0,248.0,148.0,completed,C2,Bob Patel,Regular,NONE,2024-01-20
+I011,O008,P1,Wireless Headphones,Electronics,2,2500.0,1400.0,20.0,4000.0,2800.0,1200.0,0.0,4000.0,1200.0,completed,C3,Carol Nair,Premium,WINTER20,2024-01-22
+I012,O009,P4,Yoga Mat,Sports,1,800.0,350.0,10.0,0.0,350.0,0.0,0.0,0.0,0.0,cancelled,C6,Frank Joshi,New,NEWUSER10,2024-01-25
+I013,O010,P5,Water Bottle,Sports,1,450.0,120.0,0.0,450.0,120.0,330.0,0.0,450.0,330.0,completed,C4,David Khan,New,NONE,2024-01-28
+I014,O010,P8,Protein Powder,Health,1,1200.0,600.0,0.0,1200.0,600.0,600.0,0.0,1200.0,600.0,completed,C4,David Khan,New,NONE,2024-01-28
+I015,O011,P1,Wireless Headphones,Electronics,1,2500.0,1400.0,15.0,2125.0,1400.0,725.0,500.0,1625.0,225.0,completed,C1,Alice Sharma,Premium,FLAT15,2024-02-01
+I016,O012,P6,Novel - Atomic Habits,Books,2,499.0,150.0,0.0,998.0,300.0,698.0,0.0,998.0,698.0,completed,C5,Eva Singh,Regular,NONE,2024-02-03
+I017,O012,P9,Notebook Set,Stationery,1,250.0,70.0,0.0,250.0,70.0,180.0,0.0,250.0,180.0,completed,C5,Eva Singh,Regular,NONE,2024-02-03
+I018,O013,P3,Running Shoes,Footwear,1,3200.0,1800.0,15.0,2720.0,1800.0,920.0,3200.0,-480.0,-2280.0,completed,C7,Grace Mehta,Regular,FLAT15,2024-02-05
+I019,O014,P7,USB-C Cable,Accessories,3,199.0,50.0,0.0,597.0,150.0,447.0,0.0,597.0,447.0,completed,C2,Bob Patel,Regular,NONE,2024-02-08
+I020,O014,P2,Phone Case,Accessories,2,300.0,80.0,0.0,600.0,160.0,440.0,0.0,600.0,440.0,completed,C2,Bob Patel,Regular,NONE,2024-02-08
+I021,O015,P8,Protein Powder,Health,2,1200.0,600.0,10.0,2160.0,1200.0,960.0,0.0,2160.0,960.0,completed,C8,Henry Verma,New,NEWUSER10,2024-02-10
+I022,O015,P5,Water Bottle,Sports,1,450.0,120.0,10.0,405.0,120.0,285.0,0.0,405.0,285.0,completed,C8,Henry Verma,New,NEWUSER10,2024-02-10

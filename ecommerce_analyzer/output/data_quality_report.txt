@@ -1,0 +1,4 @@
+DATA QUALITY EXCEPTION REPORT
+========================================
+  - Removed 1 duplicate order(s).
+  - Item I017 had no quantity — set to 1.

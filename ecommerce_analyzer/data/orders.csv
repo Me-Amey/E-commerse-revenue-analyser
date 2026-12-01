@@ -1,0 +1,17 @@
+order_id,customer_id,customer_name,segment,order_date,campaign,status
+O001,C1,Alice Sharma,Premium,2024-01-05,WINTER20,completed
+O002,C2,Bob Patel,Regular,2024-01-07,NONE,completed
+O003,C3,Carol Nair,Premium,2024-01-10,WINTER20,cancelled
+O004,C1,Alice Sharma,Premium,2024-01-12,NONE,completed
+O005,C4,David Khan,New,2024-01-15,NEWUSER10,completed
+O006,C5,Eva Singh,Regular,2024-01-18,NONE,completed
+O007,C2,Bob Patel,Regular,2024-01-20,NONE,completed
+O008,C3,Carol Nair,Premium,2024-01-22,WINTER20,completed
+O009,C6,Frank Joshi,New,2024-01-25,NEWUSER10,cancelled
+O010,C4,David Khan,New,2024-01-28,NONE,completed
+O011,C1,Alice Sharma,Premium,2024-02-01,FLAT15,completed
+O012,C5,Eva Singh,Regular,2024-02-03,NONE,completed
+O013,C7,Grace Mehta,Regular,2024-02-05,FLAT15,completed
+O014,C2,Bob Patel,Regular,2024-02-08,,completed
+O015,C8,Henry Verma,New,2024-02-10,NEWUSER10,completed
+O002,C2,Bob Patel,Regular,2024-01-07,NONE,completed
