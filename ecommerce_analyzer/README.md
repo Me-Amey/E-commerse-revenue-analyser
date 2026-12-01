@@ -47,4 +47,3 @@ python app.py
 If `pip` and `python` are not recognized, use the full path:
 
 ```bash
-cd "c:\Amey\Devl mini project\ecommerce_analyzer"
