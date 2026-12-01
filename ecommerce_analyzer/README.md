@@ -41,14 +41,10 @@ matplotlib
 
 ```bash
 pip install matplotlib
-cd "c:\Amey\Devl mini project\ecommerce_analyzer"
 python app.py
 ```
 
 If `pip` and `python` are not recognized, use the full path:
 
 ```bash
-C:\Users\ameyp\AppData\Local\Python\pythoncore-3.15-64\python.exe -m pip install matplotlib
 cd "c:\Amey\Devl mini project\ecommerce_analyzer"
-C:\Users\ameyp\AppData\Local\Python\pythoncore-3.15-64\python.exe app.py
-```
