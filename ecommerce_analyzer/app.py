@@ -11,14 +11,12 @@ OUTPUT_DIR = "output"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
-# read CSV into list of dicts
 
 def read_csv(path):
     with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
-# Load the CSV files
 
 def load_and_clean():
     orders  = read_csv("data/orders.csv")
@@ -27,7 +25,6 @@ def load_and_clean():
 
     issues = []
 
-    # orders: remove duplicates, fill missing fields ---
     seen = set()
     unique_orders = []
     dupes = 0
@@ -46,7 +43,6 @@ def load_and_clean():
         issues.append(f"Removed {dupes} duplicate order(s).")
     orders = unique_orders
 
-    # fill missing quantity
     for row in items:
         if not row.get("quantity", "").strip():
             issues.append(f"Item {row['item_id']} had no quantity — set to 1.")
@@ -54,7 +50,6 @@ def load_and_clean():
         if not row.get("discount_pct", "").strip():
             row["discount_pct"] = "0"
 
-    # remove zero/negative amounts
     valid_refunds = []
     for row in refunds:
         try:
@@ -79,7 +74,6 @@ def load_and_clean():
     return orders, items, refunds, issues
 
 
-# Reconcile orders into flat records
 
 def reconcile(orders, items, refunds):
     order_map = {o["order_id"]: o for o in orders}
@@ -268,7 +262,6 @@ def build_chart(parent_frame):
     canvas.get_tk_widget().pack(fill=tk.BOTH, expand=True)
 
 
-# GUI
 
 class App(tk.Tk):
     def __init__(self, issues):
