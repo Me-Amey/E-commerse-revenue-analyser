@@ -11,18 +11,14 @@ OUTPUT_DIR = "output"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
-# ─────────────────────────────────────────────
-#  Helpers — read CSV into list of dicts
-# ─────────────────────────────────────────────
+# read CSV into list of dicts
 
 def read_csv(path):
     with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
-# ─────────────────────────────────────────────
-#  STEP 1 — Load and clean the three CSV files
-# ─────────────────────────────────────────────
+# Load the CSV files
 
 def load_and_clean():
     orders  = read_csv("data/orders.csv")
@@ -31,7 +27,7 @@ def load_and_clean():
 
     issues = []
 
-    # --- orders: remove duplicates, fill missing fields ---
+    # orders: remove duplicates, fill missing fields ---
     seen = set()
     unique_orders = []
     dupes = 0
@@ -50,7 +46,7 @@ def load_and_clean():
         issues.append(f"Removed {dupes} duplicate order(s).")
     orders = unique_orders
 
-    # --- items: fill missing quantity ---
+    # fill missing quantity
     for row in items:
         if not row.get("quantity", "").strip():
             issues.append(f"Item {row['item_id']} had no quantity — set to 1.")
@@ -58,7 +54,7 @@ def load_and_clean():
         if not row.get("discount_pct", "").strip():
             row["discount_pct"] = "0"
 
-    # --- refunds: remove zero/negative amounts ---
+    # remove zero/negative amounts
     valid_refunds = []
     for row in refunds:
         try:
@@ -83,9 +79,7 @@ def load_and_clean():
     return orders, items, refunds, issues
 
 
-# ─────────────────────────────────────────────
-#  STEP 2 — Reconcile orders into flat records
-# ─────────────────────────────────────────────
+# Reconcile orders into flat records
 
 def reconcile(orders, items, refunds):
     order_map = {o["order_id"]: o for o in orders}
@@ -95,7 +89,6 @@ def reconcile(orders, items, refunds):
         oid = r["order_id"]
         refund_totals[oid] = refund_totals.get(oid, 0) + float(r["refund_amount"])
 
-    # count lines per order so refund is split evenly
     lines_per_order = {}
     for item in items:
         oid = item["order_id"]
@@ -148,7 +141,7 @@ def reconcile(orders, items, refunds):
             "order_date":   order.get("order_date", ""),
         })
 
-    # save reconciled CSV
+    # save CSV
     if records:
         keys = list(records[0].keys())
         with open(f"{OUTPUT_DIR}/reconciled_orders.csv", "w", newline="", encoding="utf-8") as f:
@@ -159,9 +152,7 @@ def reconcile(orders, items, refunds):
     return records
 
 
-# ─────────────────────────────────────────────
-#  STEP 3 — SQLite database
-# ─────────────────────────────────────────────
+# SQLite database
 
 def init_db(records):
     conn = sqlite3.connect(DB_FILE)
@@ -201,9 +192,7 @@ def get_conn():
     return sqlite3.connect(DB_FILE)
 
 
-# ─────────────────────────────────────────────
-#  STEP 4 — Summary queries
-# ─────────────────────────────────────────────
+# Sqllite queries
 
 def query(sql):
     conn = get_conn()
@@ -247,9 +236,7 @@ def summary_by_campaign():
     """)
 
 
-# ─────────────────────────────────────────────
-#  STEP 5 — Chart
-# ─────────────────────────────────────────────
+# Chart
 
 def build_chart(parent_frame):
     cols, rows = summary_by_product()
@@ -281,9 +268,7 @@ def build_chart(parent_frame):
     canvas.get_tk_widget().pack(fill=tk.BOTH, expand=True)
 
 
-# ─────────────────────────────────────────────
-#  STEP 6 — GUI
-# ─────────────────────────────────────────────
+# GUI
 
 class App(tk.Tk):
     def __init__(self, issues):
@@ -417,9 +402,7 @@ class App(tk.Tk):
         text.config(state=tk.DISABLED)
 
 
-# ─────────────────────────────────────────────
-#  Entry point
-# ─────────────────────────────────────────────
+# refresh the database and launch the GUI
 
 if __name__ == "__main__":
     print("Loading and cleaning data...")
